@@ -17,9 +17,8 @@ Each release carries:
 
 ## Container image
 
-```bash
-docker pull ghcr.io/maheshbrodev/teledrive:latest
-```
+The release carries the image as `teledrive-<version>-image.tar.gz` for `docker load`. The release
+workflow also targets `ghcr.io/maheshbrodev/teledrive` once GitHub Actions is available.
 
 ## Run it
 
